@@ -18,9 +18,11 @@
 206.168.34.0/24|Censys
 206.168.35.0/24|Censys
 47.245.128.0/17|Alibaba
+39.96.0.0/13|Alibaba
 47.120.0.0/15|Alibaba
 47.251.0.0/16|Alibaba
 47.238.0.0/15|Alibaba
+78.109.192.0/20|Afranet
 180.76.192.0/22|Beijing Baidu Netcom
 115.190.184.0/21|Beijing Volcano Engine
 45.84.88.0/24|CGI GLOBAL LIMITED
@@ -34,6 +36,7 @@
 173.249.30.0/23|Contabo GmbH
 209.126.77.0/24|Contabo Inc.
 202.10.40.0/22|CV. Rumahweb Indonesia
+78.157.32.0/19|Dade Samane Fanava
 158.173.157.0/24|Datacamp Limited
 134.209.160.0/20|DigitalOcean, LLC
 166.1.131.0/24|Fast Servers (Pty) Ltd
@@ -101,6 +104,7 @@
 148.252.128.0/19|Vodafone Limited
 130.12.181.0/24|VPS Dedicated LLC
 102.220.160.0/22|VPS Dedicated LLC
+45.164.248.0/22|WIGVAN ROGERIO
 156.227.235.0/24|YISU CLOUD LTD
 195.63.0.0/20|3xK Tech GmbH
 217.181.64.0/20|3xK Tech GmbH
