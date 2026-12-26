@@ -31,6 +31,7 @@
 173.249.30.0/23|Contabo GmbH
 45.84.88.0/24|CGI GLOBAL LIMITED
 158.173.157.0/24|Datacamp Limited
+134.209.160.0/20|DigitalOcean, LLC
 166.1.131.0/24|Fast Servers (Pty) Ltd
 213.177.179.0/24|Feo Prest SRL
 213.209.159.0/24|Feo Prest SRL
