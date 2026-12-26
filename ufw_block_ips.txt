@@ -18,10 +18,12 @@
 206.168.34.0/24|Censys
 206.168.35.0/24|Censys
 47.245.128.0/17|Alibaba
+47.120.0.0/15|Alibaba
 47.251.0.0/16|Alibaba
 47.238.0.0/15|Alibaba
 180.76.192.0/22|Beijing Baidu Netcom
 115.190.184.0/21|Beijing Volcano Engine
+45.84.88.0/24|CGI GLOBAL LIMITED
 101.99.8.0/21|CMC Telecom
 73.200.0.0/15|Comcast
 13.140.74.0/23|Contabo Asia
@@ -30,7 +32,8 @@
 84.247.160.0/19|Contabo GmbH
 161.97.176.0/21|Contabo GmbH
 173.249.30.0/23|Contabo GmbH
-45.84.88.0/24|CGI GLOBAL LIMITED
+209.126.77.0/24|Contabo Inc.
+202.10.40.0/22|CV. Rumahweb Indonesia
 158.173.157.0/24|Datacamp Limited
 134.209.160.0/20|DigitalOcean, LLC
 166.1.131.0/24|Fast Servers (Pty) Ltd
@@ -44,6 +47,8 @@
 166.108.224.0/20|HUAWEI CLOUDS
 210.0.128.0/17|HGC Global
 204.44.64.0/22|HostPapa
+209.159.144.0/20|Interserver, Inc
+31.70.128.0/19|IONOS SE
 66.179.136.0/22|IONOS SE
 74.208.0.0/16|IONOS SE
 220.88.0.0/14|Korea Telecom
