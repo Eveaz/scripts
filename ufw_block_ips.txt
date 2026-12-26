@@ -35,18 +35,23 @@
 73.200.0.0/15|Comcast
 13.140.74.0/23|Contabo Asia
 13.140.128.0/18|Contabo GmbH
+62.84.184.20|Contabo GmbH
 80.241.216.0/23|Contabo GmbH
 84.247.160.0/19|Contabo GmbH
+147.93.168.0/22|Contabo Asia
 161.97.176.0/21|Contabo GmbH
 164.68.110.0/23|Contabo GmbH
+169.58.128.0/17|Contabo GmbH
 173.249.30.0/23|Contabo GmbH
 185.250.36.0/23|Contabo GmbH
 209.126.77.0/24|Contabo Inc.
 202.10.40.0/22|CV. Rumahweb Indonesia
 78.157.32.0/19|Dade Samane Fanava
 158.173.157.0/24|Datacamp Limited
+64.225.112.0/20|DigitalOcean, LLC
 128.199.64.0/18|DigitalOcean, LLC
 134.209.160.0/20|DigitalOcean, LLC
+157.230.208.0/20|DigitalOcean, LLC
 166.1.131.0/24|Fast Servers (Pty) Ltd
 213.177.179.0/24|Feo Prest SRL
 213.209.159.0/24|Feo Prest SRL
@@ -63,6 +68,7 @@
 31.70.128.0/19|IONOS SE
 66.179.136.0/22|IONOS SE
 74.208.0.0/16|IONOS SE
+103.99.206.0/23|Kerala Vision Broad
 220.88.0.0/14|Korea Telecom
 45.144.212.0/24|KPROHOST LLC
 77.83.39.0/24|KPROHOST LLC
