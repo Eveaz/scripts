@@ -18,15 +18,18 @@
 206.168.34.0/24|Censys
 206.168.35.0/24|Censys
 47.245.128.0/17|Alibaba
+8.222.128.0/17|Alibaba
 39.96.0.0/13|Alibaba
 47.120.0.0/15|Alibaba
 47.236.0.0/15|Alibaba
 47.238.0.0/15|Alibaba
 47.251.0.0/16|Alibaba
 78.109.192.0/20|Afranet
+194.195.112.0/21|Akamai Connected Cloud
 80.211.128.0/18|Aruba S.p.A.
 180.76.192.0/22|Beijing Baidu Netcom
 115.190.184.0/21|Beijing Volcano Engine
+122.165.162.0/24|Bharti Airtel Ltd.
 45.84.88.0/24|CGI GLOBAL LIMITED
 101.99.8.0/21|CMC Telecom
 73.200.0.0/15|Comcast
