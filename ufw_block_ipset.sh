@@ -79,7 +79,7 @@ add_rule() {
     local anchor="-A $chain -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT"
     grep -qF -- "$rule" "$file" && return 0
     grep -qF -- "$anchor" "$file" || die "$file 中找不到插入位置"
-    cp -n "$file" "$file.bak_ufw_block"
+    [[ -e $file.bak_ufw_block ]] || cp "$file" "$file.bak_ufw_block"
     sed -i "/^$anchor/a $rule" "$file"
 }
 add_rule /etc/ufw/before.rules  ufw-before-input  ufw_block4
